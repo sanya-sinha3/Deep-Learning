@@ -6,8 +6,8 @@ I recently started learning Deep Learning, and this repository is my practice lo
 
 | # | Notebook | Description |
 |---|----------|-------------|
-| 1 | [2ANNforregressor.ipynb](./2ANNforregressor.ipynb) | Artificial Neural Network for a **regression** problem (predicting continuous values) |
-| 2 | [3ANNforclassification.ipynb](./3ANNforclassification.ipynb) | Artificial Neural Network for a **classification** problem (predicting categories) |
+| 1 | [2ANNforregressor.ipynb](./2ANNforregressor.ipynb) | ANN for **regression**: predicting power plant energy output using the Power Plant dataset |
+| 2 | [3ANNforclassification.ipynb](./3ANNforclassification.ipynb) | ANN for **multi-class classification**: classifying date fruit types using the Date Fruit dataset |
 
 ## 🔍 What I practiced in these notebooks
 - Data loading and preprocessing
